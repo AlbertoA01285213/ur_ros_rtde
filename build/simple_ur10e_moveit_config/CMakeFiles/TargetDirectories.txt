@@ -1,0 +1,9 @@
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/uninstall.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/simple_ur10e_moveit_config_uninstall.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/test.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/edit_cache.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/rebuild_cache.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/list_install_components.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/install.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/install/local.dir
+/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/simple_ur10e_moveit_config/CMakeFiles/install/strip.dir

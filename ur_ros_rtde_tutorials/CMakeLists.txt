@@ -92,6 +92,8 @@ ament_export_targets(
 set(EXAMPLES_SOURCES
     src/linear_movements.cpp
     src/trajectory_execution.cpp
+    src/posiciones_ur5.cpp
+    src/joints_ur5.cpp
 )
 
 foreach(EXAMPLE_SOURCE ${EXAMPLES_SOURCES})

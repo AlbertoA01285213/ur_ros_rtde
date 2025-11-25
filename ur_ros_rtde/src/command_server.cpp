@@ -37,7 +37,7 @@ int main(int argc, char **argv)
 {
     rclcpp::init(argc, argv);
     auto node = rclcpp::Node::make_shared("command_server_node");
-    auto robot_ip = node->declare_parameter<std::string>("robot_ip", "127.0.0.1");
+    auto robot_ip = node->declare_parameter<std::string>("robot_ip", "192.168.1.12"); //127.0.0.1
     auto rtde_frequency = node->declare_parameter<double>("command_server"
                                                           ".rtde_frequency",
                                                           500.0);

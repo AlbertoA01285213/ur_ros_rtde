@@ -1,0 +1,46 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_simple_clients/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_simple_clients
+-- Install configuration: ""
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients//include
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients//include/ur_ros_rtde_simple_clients
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients//include/ur_ros_rtde_simple_clients/simple_service_client_template.hpp
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients//include/ur_ros_rtde_simple_clients/simple_action_client_template.hpp
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ament_index/resource_index/package_run_dependencies/ur_ros_rtde_simple_clients
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ament_index/resource_index/parent_prefix_path/ur_ros_rtde_simple_clients
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/environment/ament_prefix_path.sh
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/environment/ament_prefix_path.dsv
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/environment/path.sh
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/environment/path.dsv
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/local_setup.bash
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/local_setup.sh
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/local_setup.zsh
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/local_setup.dsv
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/package.dsv
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ament_index/resource_index/packages/ur_ros_rtde_simple_clients
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/cmake/ur_ros_rtde_simple_clientsConfig.cmake
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/cmake/ur_ros_rtde_simple_clientsConfig-version.cmake
+-- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/package.xml

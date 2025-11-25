@@ -1,0 +1,278 @@
+[0.018s] Invoking command in '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials': AMENT_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:/home/alberto/Documents/kia_gd_ws/install/ur:/home/alberto/Documents/kia_gd_ws/install/ur_calibration:/home/alberto/Documents/kia_gd_ws/install/ur_robot_driver:/home/alberto/Documents/kia_gd_ws/install/ur_moveit_config:/home/alberto/Documents/kia_gd_ws/install/ur_bringup:/home/alberto/Documents/kia_gd_ws/install/ur_controllers:/home/alberto/Documents/kia_gd_ws/install/ur_dashboard_msgs:/home/alberto/Documents/kia_gd_ws/install/kia_gd:/home/alberto/install/vectornav:/home/alberto/install/vectornav_msgs:/home/alberto/install/uuv_teleop:/home/alberto/install/uuv_description:/home/alberto/install/sub:/home/alberto/install/pid:/home/alberto/ros2_ws/install/docker_test:/opt/ros/humble:/home/alberto/install/catkin:/home/alberto/ros2_ws/install/sub:/home/alberto/ros2_ws/install/pid:/home/alberto/ros2_ws/install/catkin:/home/alberto/uuv/install/uuv LD_LIBRARY_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/lib:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_tutorials -DCMAKE_INSTALL_PREFIX=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials
+[0.083s] -- The C compiler identification is GNU 11.4.0
+[0.146s] -- The CXX compiler identification is GNU 11.4.0
+[0.155s] -- Detecting C compiler ABI info
+[0.232s] -- Detecting C compiler ABI info - done
+[0.246s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.246s] -- Detecting C compile features
+[0.247s] -- Detecting C compile features - done
+[0.252s] -- Detecting CXX compiler ABI info
+[0.347s] -- Detecting CXX compiler ABI info - done
+[0.357s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.358s] -- Detecting CXX compile features
+[0.358s] -- Detecting CXX compile features - done
+[0.364s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.837s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.072s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.081s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.094s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.112s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.136s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.204s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.209s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.321s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.355s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.407s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.422s] -- Looking for pthread.h
+[1.507s] -- Looking for pthread.h - found
+[1.507s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.597s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.598s] -- Found Threads: TRUE  
+[1.666s] -- Found rclcpp_action: 16.0.15 (/opt/ros/humble/share/rclcpp_action/cmake)
+[1.712s] -- Found pluginlib: 5.1.2 (/opt/ros/humble/share/pluginlib/cmake)
+[1.747s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.764s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[1.808s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system thread 
+[1.809s] -- Found ur_ros_rtde: 0.0.0 (/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/share/ur_ros_rtde/cmake)
+[1.812s] -- Found ur_ros_rtde_msgs: 0.0.0 (/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/share/ur_ros_rtde_msgs/cmake)
+[1.881s] -- Found ur_ros_rtde_simple_clients: 0.0.0 (/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients/share/ur_ros_rtde_simple_clients/cmake)
+[1.885s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[2.387s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[3.200s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.535s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.568s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[3.574s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[3.610s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[3.610s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[3.611s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[3.611s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[3.639s] -- Found PythonExtra: .so  
+[3.847s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.880s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.882s] -- Configured cppcheck include dirs: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_tutorials/include;$<BUILD_INTERFACE:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_tutorials/include>
+[3.883s] -- Configured cppcheck exclude dirs and/or files: 
+[3.884s] -- Added test 'lint_cmake' to check CMake code style
+[3.885s] -- Added test 'uncrustify' to check C / C++ code style
+[3.885s] -- Configured uncrustify additional arguments: 
+[3.886s] -- Added test 'xmllint' to check XML markup files
+[3.889s] -- Configuring done
+[3.964s] -- Generating done
+[3.995s] -- Build files have been written to: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials
+[4.010s] Invoked command in '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials' returned '0': AMENT_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:/home/alberto/Documents/kia_gd_ws/install/ur:/home/alberto/Documents/kia_gd_ws/install/ur_calibration:/home/alberto/Documents/kia_gd_ws/install/ur_robot_driver:/home/alberto/Documents/kia_gd_ws/install/ur_moveit_config:/home/alberto/Documents/kia_gd_ws/install/ur_bringup:/home/alberto/Documents/kia_gd_ws/install/ur_controllers:/home/alberto/Documents/kia_gd_ws/install/ur_dashboard_msgs:/home/alberto/Documents/kia_gd_ws/install/kia_gd:/home/alberto/install/vectornav:/home/alberto/install/vectornav_msgs:/home/alberto/install/uuv_teleop:/home/alberto/install/uuv_description:/home/alberto/install/sub:/home/alberto/install/pid:/home/alberto/ros2_ws/install/docker_test:/opt/ros/humble:/home/alberto/install/catkin:/home/alberto/ros2_ws/install/sub:/home/alberto/ros2_ws/install/pid:/home/alberto/ros2_ws/install/catkin:/home/alberto/uuv/install/uuv LD_LIBRARY_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/lib:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_tutorials -DCMAKE_INSTALL_PREFIX=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials
+[4.012s] Invoking command in '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials': AMENT_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:/home/alberto/Documents/kia_gd_ws/install/ur:/home/alberto/Documents/kia_gd_ws/install/ur_calibration:/home/alberto/Documents/kia_gd_ws/install/ur_robot_driver:/home/alberto/Documents/kia_gd_ws/install/ur_moveit_config:/home/alberto/Documents/kia_gd_ws/install/ur_bringup:/home/alberto/Documents/kia_gd_ws/install/ur_controllers:/home/alberto/Documents/kia_gd_ws/install/ur_dashboard_msgs:/home/alberto/Documents/kia_gd_ws/install/kia_gd:/home/alberto/install/vectornav:/home/alberto/install/vectornav_msgs:/home/alberto/install/uuv_teleop:/home/alberto/install/uuv_description:/home/alberto/install/sub:/home/alberto/install/pid:/home/alberto/ros2_ws/install/docker_test:/opt/ros/humble:/home/alberto/install/catkin:/home/alberto/ros2_ws/install/sub:/home/alberto/ros2_ws/install/pid:/home/alberto/ros2_ws/install/catkin:/home/alberto/uuv/install/uuv LD_LIBRARY_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/lib:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials -- -j8 -l8
+[4.066s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[4.081s] [  5%] [32mBuilding CXX object CMakeFiles/trajectory_execution.dir/src/trajectory_execution.cpp.o[0m
+[4.083s] [  8%] [32mBuilding CXX object CMakeFiles/linear_movements.dir/src/linear_movements.cpp.o[0m
+[4.084s] [ 10%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[4.099s] [ 10%] Built target ament_cmake_python_copy_ur_ros_rtde_tutorials
+[4.506s] running egg_info
+[4.547s] creating ur_ros_rtde_tutorials.egg-info
+[4.547s] writing ur_ros_rtde_tutorials.egg-info/PKG-INFO
+[4.547s] writing dependency_links to ur_ros_rtde_tutorials.egg-info/dependency_links.txt
+[4.547s] writing top-level names to ur_ros_rtde_tutorials.egg-info/top_level.txt
+[4.548s] writing manifest file 'ur_ros_rtde_tutorials.egg-info/SOURCES.txt'
+[4.656s] reading manifest file 'ur_ros_rtde_tutorials.egg-info/SOURCES.txt'
+[4.658s] writing manifest file 'ur_ros_rtde_tutorials.egg-info/SOURCES.txt'
+[4.709s] [ 10%] Built target ament_cmake_python_build_ur_ros_rtde_tutorials_egg
+[4.951s] [ 10%] Built target ur_ros_rtde_tutorials__cpp
+[4.971s] [ 13%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[4.971s] [ 16%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[4.976s] [ 18%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[5.146s] [ 21%] [32mBuilding C object CMakeFiles/ur_ros_rtde_tutorials__rosidl_generator_c.dir/rosidl_generator_c/ur_ros_rtde_tutorials/action/detail/move_down_until_force__functions.c.o[0m
+[5.620s] [ 24%] [32m[1mLinking C shared library libur_ros_rtde_tutorials__rosidl_generator_c.so[0m
+[5.781s] [ 24%] Built target ur_ros_rtde_tutorials__rosidl_generator_c
+[5.822s] [ 27%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.831s] [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.836s] [ 32%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.022s] [ 35%] [32mBuilding CXX object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ur_ros_rtde_tutorials/action/move_down_until_force__type_support.cpp.o[0m
+[6.046s] [ 37%] [32mBuilding CXX object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ur_ros_rtde_tutorials/action/detail/dds_fastrtps/move_down_until_force__type_support.cpp.o[0m
+[6.475s] [ 40%] [32mBuilding CXX object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support.cpp.o[0m
+[7.180s] [ 43%] [32mBuilding C object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support.c.o[0m
+[7.344s] [ 45%] [32mBuilding CXX object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_c.dir/rosidl_typesupport_c/ur_ros_rtde_tutorials/action/move_down_until_force__type_support.cpp.o[0m
+[7.397s] [ 48%] [32m[1mLinking C shared library libur_ros_rtde_tutorials__rosidl_typesupport_introspection_c.so[0m
+[7.508s] [ 48%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c
+[7.519s] [ 51%] [32mBuilding CXX object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support_c.cpp.o[0m
+[7.552s] [ 54%] [32m[1mLinking CXX shared library libur_ros_rtde_tutorials__rosidl_typesupport_c.so[0m
+[7.697s] [ 54%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_c
+[7.738s] [ 56%] [32m[1mLinking CXX shared library libur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp.so[0m
+[7.897s] [ 59%] [32m[1mLinking CXX shared library libur_ros_rtde_tutorials__rosidl_typesupport_cpp.so[0m
+[8.044s] [ 59%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp
+[8.080s] [ 59%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_cpp
+[8.159s] [ 62%] [32mBuilding CXX object CMakeFiles/tutorial_plugins_lib.dir/src/move_down_until_force.cpp.o[0m
+[8.210s] [ 64%] [32m[1mLinking CXX shared library libur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp.so[0m
+[8.523s] [ 64%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp
+[8.624s] [ 67%] [32m[1mLinking CXX shared library libur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c.so[0m
+[8.838s] [ 67%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c
+[8.904s] [ 67%] Built target ur_ros_rtde_tutorials
+[8.993s] [ 70%] [34m[1mGenerating Python code for ROS interfaces[0m
+[11.664s] [ 70%] Built target ur_ros_rtde_tutorials__py
+[11.700s] [ 72%] [32mBuilding C object CMakeFiles/ur_ros_rtde_tutorials__rosidl_generator_py.dir/rosidl_generator_py/ur_ros_rtde_tutorials/action/_move_down_until_force_s.c.o[0m
+[11.976s] [ 75%] [32m[1mLinking C shared library rosidl_generator_py/ur_ros_rtde_tutorials/libur_ros_rtde_tutorials__rosidl_generator_py.so[0m
+[12.123s] [ 75%] Built target ur_ros_rtde_tutorials__rosidl_generator_py
+[12.176s] [ 78%] [32mBuilding C object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ur_ros_rtde_tutorials/_ur_ros_rtde_tutorials_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[12.188s] [ 81%] [32mBuilding C object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ur_ros_rtde_tutorials/_ur_ros_rtde_tutorials_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[12.460s] [ 83%] [32m[1mLinking C shared library rosidl_generator_py/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[12.537s] [ 86%] [32m[1mLinking C shared library rosidl_generator_py/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[12.611s] [ 86%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c__pyext
+[12.669s] [ 89%] [32mBuilding C object CMakeFiles/ur_ros_rtde_tutorials__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ur_ros_rtde_tutorials/_ur_ros_rtde_tutorials_s.ep.rosidl_typesupport_c.c.o[0m
+[12.806s] [ 89%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c__pyext
+[12.944s] [ 91%] [32m[1mLinking C shared library rosidl_generator_py/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[13.084s] [ 91%] Built target ur_ros_rtde_tutorials__rosidl_typesupport_c__pyext
+[13.804s] [ 94%] [32m[1mLinking CXX executable trajectory_execution[0m
+[14.086s] [ 94%] Built target trajectory_execution
+[14.449s] [ 97%] [32m[1mLinking CXX executable linear_movements[0m
+[14.775s] [ 97%] Built target linear_movements
+[19.330s] [100%] [32m[1mLinking CXX shared library libtutorial_plugins_lib.so[0m
+[19.577s] [100%] Built target tutorial_plugins_lib
+[19.593s] Invoked command in '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials' returned '0': AMENT_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:/home/alberto/Documents/kia_gd_ws/install/ur:/home/alberto/Documents/kia_gd_ws/install/ur_calibration:/home/alberto/Documents/kia_gd_ws/install/ur_robot_driver:/home/alberto/Documents/kia_gd_ws/install/ur_moveit_config:/home/alberto/Documents/kia_gd_ws/install/ur_bringup:/home/alberto/Documents/kia_gd_ws/install/ur_controllers:/home/alberto/Documents/kia_gd_ws/install/ur_dashboard_msgs:/home/alberto/Documents/kia_gd_ws/install/kia_gd:/home/alberto/install/vectornav:/home/alberto/install/vectornav_msgs:/home/alberto/install/uuv_teleop:/home/alberto/install/uuv_description:/home/alberto/install/sub:/home/alberto/install/pid:/home/alberto/ros2_ws/install/docker_test:/opt/ros/humble:/home/alberto/install/catkin:/home/alberto/ros2_ws/install/sub:/home/alberto/ros2_ws/install/pid:/home/alberto/ros2_ws/install/catkin:/home/alberto/uuv/install/uuv LD_LIBRARY_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/lib:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials -- -j8 -l8
+[19.596s] Invoking command in '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials': AMENT_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:/home/alberto/Documents/kia_gd_ws/install/ur:/home/alberto/Documents/kia_gd_ws/install/ur_calibration:/home/alberto/Documents/kia_gd_ws/install/ur_robot_driver:/home/alberto/Documents/kia_gd_ws/install/ur_moveit_config:/home/alberto/Documents/kia_gd_ws/install/ur_bringup:/home/alberto/Documents/kia_gd_ws/install/ur_controllers:/home/alberto/Documents/kia_gd_ws/install/ur_dashboard_msgs:/home/alberto/Documents/kia_gd_ws/install/kia_gd:/home/alberto/install/vectornav:/home/alberto/install/vectornav_msgs:/home/alberto/install/uuv_teleop:/home/alberto/install/uuv_description:/home/alberto/install/sub:/home/alberto/install/pid:/home/alberto/ros2_ws/install/docker_test:/opt/ros/humble:/home/alberto/install/catkin:/home/alberto/ros2_ws/install/sub:/home/alberto/ros2_ws/install/pid:/home/alberto/ros2_ws/install/catkin:/home/alberto/uuv/install/uuv LD_LIBRARY_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/lib:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials
+[19.609s] -- Install configuration: ""
+[19.609s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ament_index/resource_index/rosidl_interfaces/ur_ros_rtde_tutorials
+[19.609s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/move_down_until_force.h
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support.h
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__struct.h
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__functions.h
+[19.610s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__functions.c
+[19.611s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg
+[19.611s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg/rosidl_generator_c__visibility_control.h
+[19.611s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/library_path.sh
+[19.611s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/library_path.dsv
+[19.611s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_generator_c.so
+[19.612s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_generator_c.so" to ""
+[19.612s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials
+[19.612s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action
+[19.612s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail
+[19.612s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__rosidl_typesupport_fastrtps_c.h
+[19.612s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg
+[19.613s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[19.613s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c.so
+[19.613s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c.so" to ""
+[19.613s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials
+[19.613s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action
+[19.613s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail
+[19.613s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__builder.hpp
+[19.613s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__traits.hpp
+[19.613s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__struct.hpp
+[19.614s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support.hpp
+[19.614s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/move_down_until_force.hpp
+[19.614s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg
+[19.614s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg/rosidl_generator_cpp__visibility_control.hpp
+[19.614s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials
+[19.614s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action
+[19.614s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail
+[19.615s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/dds_fastrtps
+[19.615s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__rosidl_typesupport_fastrtps_cpp.hpp
+[19.615s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg
+[19.615s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[19.615s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp.so
+[19.615s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp.so" to ""
+[19.615s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials
+[19.615s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action
+[19.616s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail
+[19.616s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support.c
+[19.616s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__rosidl_typesupport_introspection_c.h
+[19.616s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg
+[19.616s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[19.616s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_introspection_c.so
+[19.616s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_introspection_c.so" to ""
+[19.616s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_c.so
+[19.617s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_c.so" to ""
+[19.617s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials
+[19.617s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action
+[19.617s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail
+[19.617s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__rosidl_typesupport_introspection_cpp.hpp
+[19.617s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/include/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials/action/detail/move_down_until_force__type_support.cpp
+[19.617s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp.so
+[19.618s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp.so" to ""
+[19.618s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_cpp.so
+[19.618s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_typesupport_cpp.so" to ""
+[19.618s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/pythonpath.sh
+[19.618s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/pythonpath.dsv
+[19.618s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials-0.0.0-py3.10.egg-info
+[19.618s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials-0.0.0-py3.10.egg-info/top_level.txt
+[19.618s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials-0.0.0-py3.10.egg-info/SOURCES.txt
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials-0.0.0-py3.10.egg-info/PKG-INFO
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials-0.0.0-py3.10.egg-info/dependency_links.txt
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action/_move_down_until_force_s.c
+[19.619s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action/_move_down_until_force.py
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action/__init__.py
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/libur_ros_rtde_tutorials__rosidl_generator_py.so
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/_ur_ros_rtde_tutorials_s.ep.rosidl_typesupport_fastrtps_c.c
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/_ur_ros_rtde_tutorials_s.ep.rosidl_typesupport_introspection_c.c
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/_ur_ros_rtde_tutorials_s.ep.rosidl_typesupport_c.c
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[19.620s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[19.621s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/__init__.py
+[19.674s] Listing '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials'...
+[19.674s] Compiling '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/__init__.py'...
+[19.674s] Listing '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action'...
+[19.674s] Compiling '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action/__init__.py'...
+[19.674s] Compiling '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/action/_move_down_until_force.py'...
+[19.680s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[19.680s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.681s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[19.681s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.682s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[19.682s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/local/lib/python3.10/dist-packages/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[19.682s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_generator_py.so
+[19.683s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libur_ros_rtde_tutorials__rosidl_generator_py.so" to ""
+[19.683s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/action/MoveDownUntilForce.idl
+[19.683s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/action/MoveDownUntilForce.action
+[19.683s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/plugins.xml
+[19.683s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libtutorial_plugins_lib.so
+[19.685s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/libtutorial_plugins_lib.so" to ""
+[19.686s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials//action
+[19.686s] -- Up-to-date: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials//action/MoveDownUntilForce.action
+[19.686s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/ur_ros_rtde_tutorials/linear_movements
+[19.687s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/ur_ros_rtde_tutorials/linear_movements" to ""
+[19.687s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/ur_ros_rtde_tutorials/trajectory_execution
+[19.689s] -- Set runtime path of "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/lib/ur_ros_rtde_tutorials/trajectory_execution" to ""
+[19.689s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ament_index/resource_index/package_run_dependencies/ur_ros_rtde_tutorials
+[19.689s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ament_index/resource_index/parent_prefix_path/ur_ros_rtde_tutorials
+[19.689s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/ament_prefix_path.sh
+[19.690s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/ament_prefix_path.dsv
+[19.690s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/path.sh
+[19.690s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/environment/path.dsv
+[19.690s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/local_setup.bash
+[19.695s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/local_setup.sh
+[19.695s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/local_setup.zsh
+[19.695s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/local_setup.dsv
+[19.695s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/package.dsv
+[19.696s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ament_index/resource_index/packages/ur_ros_rtde_tutorials
+[19.697s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ament_index/resource_index/ur_ros_rtde_tutorials__pluginlib__plugin/ur_ros_rtde_tutorials
+[19.697s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_generator_cExport.cmake
+[19.697s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_generator_cExport-noconfig.cmake
+[19.697s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cExport.cmake
+[19.698s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[19.698s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_generator_cppExport.cmake
+[19.698s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cppExport.cmake
+[19.698s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[19.698s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cExport.cmake
+[19.698s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_cExport.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_cExport-noconfig.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cppExport.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_cppExport.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorials__rosidl_typesupport_cppExport-noconfig.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_generator_pyExport.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorials__rosidl_generator_pyExport-noconfig.cmake
+[19.699s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorialsExport.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/export_ur_ros_rtde_tutorialsExport-noconfig.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/rosidl_cmake-extras.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ament_cmake_export_dependencies-extras.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ament_cmake_export_include_directories-extras.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ament_cmake_export_libraries-extras.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ament_cmake_export_targets-extras.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[19.700s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[19.701s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorialsConfig.cmake
+[19.701s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/cmake/ur_ros_rtde_tutorialsConfig-version.cmake
+[19.701s] -- Installing: /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_tutorials/share/ur_ros_rtde_tutorials/package.xml
+[19.704s] Invoked command in '/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials' returned '0': AMENT_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_simple_clients:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs:/home/alberto/Documents/kia_gd_ws/install/ur:/home/alberto/Documents/kia_gd_ws/install/ur_calibration:/home/alberto/Documents/kia_gd_ws/install/ur_robot_driver:/home/alberto/Documents/kia_gd_ws/install/ur_moveit_config:/home/alberto/Documents/kia_gd_ws/install/ur_bringup:/home/alberto/Documents/kia_gd_ws/install/ur_controllers:/home/alberto/Documents/kia_gd_ws/install/ur_dashboard_msgs:/home/alberto/Documents/kia_gd_ws/install/kia_gd:/home/alberto/install/vectornav:/home/alberto/install/vectornav_msgs:/home/alberto/install/uuv_teleop:/home/alberto/install/uuv_description:/home/alberto/install/sub:/home/alberto/install/pid:/home/alberto/ros2_ws/install/docker_test:/opt/ros/humble:/home/alberto/install/catkin:/home/alberto/ros2_ws/install/sub:/home/alberto/ros2_ws/install/pid:/home/alberto/ros2_ws/install/catkin:/home/alberto/uuv/install/uuv LD_LIBRARY_PATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde/lib:/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/install/ur_ros_rtde_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials

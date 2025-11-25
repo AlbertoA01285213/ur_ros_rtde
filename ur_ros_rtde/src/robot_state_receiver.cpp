@@ -44,7 +44,7 @@ robot_state_receiver::robot_state_receiver(rclcpp::Node::SharedPtr node) : node_
 
     if (!simulation_only_)
     {
-        param_string = node_->declare_parameter<std::string>("robot_ip", "127.0.0.1");
+        param_string = node_->declare_parameter<std::string>("robot_ip", "192.168.1.12");
         param_double = node_->declare_parameter<double>("robot_state_receiver.rtde_frequency", 500.0);
         receiver_interface_ = std::make_shared<ur_rtde::RTDEReceiveInterface>(param_string, param_double);
 

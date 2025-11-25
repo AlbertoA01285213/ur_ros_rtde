@@ -1,0 +1,260 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-c485a63a78cdd9bdbecc.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				},
+				{
+					"build" : "ur_ros_rtde_tutorials__py",
+					"jsonFile" : "directory-ur_ros_rtde_tutorials__py-d03031be2f0e395ee154.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials/ur_ros_rtde_tutorials__py",
+					"targetIndexes" : 
+					[
+						8
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ur_ros_rtde_tutorials",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19,
+						20
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ur_ros_rtde_tutorials_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ur_ros_rtde_tutorials_egg-68e5ea96499d5779536d.json",
+					"name" : "ament_cmake_python_build_ur_ros_rtde_tutorials_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ur_ros_rtde_tutorials::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ur_ros_rtde_tutorials-a8db677c039e6a31eb6d.json",
+					"name" : "ament_cmake_python_copy_ur_ros_rtde_tutorials",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "linear_movements::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-linear_movements-55b687435da2bfa32887.json",
+					"name" : "linear_movements",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "trajectory_execution::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-trajectory_execution-c6f5c227e4219ab8802e.json",
+					"name" : "trajectory_execution",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "tutorial_plugins_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-tutorial_plugins_lib-72acfbc52885f46ddb5a.json",
+					"name" : "tutorial_plugins_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-c0e3f4c421db7a3449f6.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials-8aca4bae83830b5e7b87.json",
+					"name" : "ur_ros_rtde_tutorials",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__cpp-d257f37bd345674e7c79.json",
+					"name" : "ur_ros_rtde_tutorials__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ur_ros_rtde_tutorials__py::@03a6c7b612976525841f",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__py-72083c1083f4692e844f.json",
+					"name" : "ur_ros_rtde_tutorials__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_generator_c-557eb4e760535f3d53cf.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_generator_py-5daa397e2e230400fe24.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_c-1960605fd44d028adf78.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_c__pyext-81805df2fccba828d61f.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_cpp-ef0c758a6a351da89d48.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c-78c5f27375c5998c40ee.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c__pyext-bfed4430c70f3c459226.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp-e1bbcfa31462a84a7682.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c-3f2b3225f23d6f164c24.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c__pyext-5c529801e8c41e242d1e.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp-5cef9723d8437f5524cf.json",
+					"name" : "ur_ros_rtde_tutorials__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_tutorials_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_tutorials_uninstall-f8ce74f097405511180e.json",
+					"name" : "ur_ros_rtde_tutorials_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_tutorials",
+		"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_tutorials"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

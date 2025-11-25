@@ -3,13 +3,21 @@ from ament_index_python.packages import get_package_share_directory
 import launch
 from launch import LaunchDescription
 from launch_ros.actions import Node, SetParameter
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration
 
 def generate_launch_description():
+
+    ip_arg = DeclareLaunchArgument(
+        "robot_ip", 
+        default_value="172.17.0.2", 
+        description="IP address of the UR robot"
+    )
 
     ######################
     #### CHANGE HERE #####
 
-    robot_ip = ""  # robot ip, example 127.0.0.1
+    robot_ip = ""  # robot ip, example 127.0.0.1 172.17.0.2 192.168.1.12
     robot_description_package = "" # ros2 pkg containing 3D files of the robot (example: ur10e_description)
     urdf_file_name = "" # urdf of the robot (example: urdf/ur10e.urdf)
     moveit_config_pkg = "" # moveit_config pkg to use (example: ur10e_moveit_config)
@@ -22,7 +30,7 @@ def generate_launch_description():
     simulation_only = False
     
     robot_state_receiver_params = {
-        "robot_ip": robot_ip,
+        "robot_ip": LaunchConfiguration("robot_ip"),
         "robot_state_receiver.simulation_only": simulation_only, 
     }
 
@@ -97,4 +105,4 @@ def generate_launch_description():
                         ],)
                 )
 
-    return LaunchDescription(nodes)
+    return LaunchDescription([ip_arg] + nodes)

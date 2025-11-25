@@ -1,0 +1,251 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-33cd0f5dde753aa85898.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				},
+				{
+					"build" : "ur_ros_rtde_gripper_commands__py",
+					"jsonFile" : "directory-ur_ros_rtde_gripper_commands__py-1118668749172106f973.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_gripper_commands/ur_ros_rtde_gripper_commands__py",
+					"targetIndexes" : 
+					[
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ur_ros_rtde_gripper_commands",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ur_ros_rtde_gripper_commands_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ur_ros_rtde_gripper_commands_egg-2d7b9fb65733ae8bd625.json",
+					"name" : "ament_cmake_python_build_ur_ros_rtde_gripper_commands_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ur_ros_rtde_gripper_commands::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ur_ros_rtde_gripper_commands-48548c0445d7b97c2b46.json",
+					"name" : "ament_cmake_python_copy_ur_ros_rtde_gripper_commands",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_preamble::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_preamble-47e289c9ac088bea6070.json",
+					"name" : "generate_preamble",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gripper_control_script_extension_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gripper_control_script_extension_lib-ca6485630281f76b4c4b.json",
+					"name" : "gripper_control_script_extension_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-2f7dd06bfcd3a49bef0d.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands-d5b5292723dd62bce278.json",
+					"name" : "ur_ros_rtde_gripper_commands",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__cpp-041cd235501ba73f8e28.json",
+					"name" : "ur_ros_rtde_gripper_commands__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ur_ros_rtde_gripper_commands__py::@411f2471ea1b3ec73d94",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__py-21f9437de599a308345b.json",
+					"name" : "ur_ros_rtde_gripper_commands__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_generator_c-75d98e84f7dde2e7a048.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_generator_py-2dcd6a7c628109ab3358.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_c-d6710d01f54b3c34d9d5.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_c__pyext-3797adb7003d4b83c323.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_cpp-bcfb4e21587d5bd51200.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_c-b30b2c3f2fe0c71bd62b.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_c__pyext-68ee482daddd29370895.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_cpp-f450be029fe075fd8796.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_c-97e091b115a06f1affa0.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_c__pyext-ed4fb5e35005b689f73a.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_cpp-268349f4af3f7d5cd3b4.json",
+					"name" : "ur_ros_rtde_gripper_commands__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_gripper_commands_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_gripper_commands_uninstall-a993e1b78ac5af4a8f07.json",
+					"name" : "ur_ros_rtde_gripper_commands_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_gripper_commands",
+		"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_gripper_commands"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

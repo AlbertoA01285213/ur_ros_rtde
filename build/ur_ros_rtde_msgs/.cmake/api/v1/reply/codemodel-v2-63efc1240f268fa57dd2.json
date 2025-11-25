@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-695f4436b2f2c535cf69.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "ur_ros_rtde_msgs__py",
+					"jsonFile" : "directory-ur_ros_rtde_msgs__py-a727cc127b0688a0830e.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_msgs/ur_ros_rtde_msgs__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "ur_ros_rtde_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_ur_ros_rtde_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_ur_ros_rtde_msgs_egg-4db4e69769a9e6ab8b5c.json",
+					"name" : "ament_cmake_python_build_ur_ros_rtde_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_ur_ros_rtde_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_ur_ros_rtde_msgs-75c0e261ff6fa4329522.json",
+					"name" : "ament_cmake_python_copy_ur_ros_rtde_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-e03d8a193bcc69cdaf10.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs-cea88eb5b3048561ba04.json",
+					"name" : "ur_ros_rtde_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__cpp-13b5d0436b6f0b8610eb.json",
+					"name" : "ur_ros_rtde_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ur_ros_rtde_msgs__py::@fc5bb5da8136e372af2b",
+					"jsonFile" : "target-ur_ros_rtde_msgs__py-c9a28f9934cbc9e80bf0.json",
+					"name" : "ur_ros_rtde_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_generator_c-105792ea91f57198f709.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_generator_py-73efdd8b884261399136.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_c-2e3b0f94fe7ca130fdef.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_c__pyext-6b20f5a97ed638aec902.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_cpp-36312b5330c9977a1c34.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_c-90f415a4fe03d58061d5.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_c__pyext-53380e35303f6f1fbdbb.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_cpp-5eecf179d7555b12e6fa.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_introspection_c-13d1a95ebbc89f922c33.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_introspection_c__pyext-0a64c7f02074f05845c2.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs__rosidl_typesupport_introspection_cpp-e0de3fd823275d185621.json",
+					"name" : "ur_ros_rtde_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_msgs_uninstall-fda58ce845cfb0bff665.json",
+					"name" : "ur_ros_rtde_msgs_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde_msgs",
+		"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

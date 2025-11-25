@@ -1,0 +1,124 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-555b4ef04e650d705bb8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ur_ros_rtde",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "base_commands_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_commands_lib-840083cd1ea3a70f4c3d.json",
+					"name" : "base_commands_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "base_dashboard_commands_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-base_dashboard_commands_lib-8c5041c865b1de0b10da.json",
+					"name" : "base_dashboard_commands_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "command_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-command_server-071a74b7505f35cc8fb6.json",
+					"name" : "command_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dashboard_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dashboard_server-fb6f7e5d5bcfe428a6c4.json",
+					"name" : "dashboard_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_control_script::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_control_script-d86511ea68047f1e623d.json",
+					"name" : "generate_control_script",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "robot_state_receiver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-robot_state_receiver-6c34ce5a73fae0cf4717.json",
+					"name" : "robot_state_receiver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-ac0dc5115c358572f213.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ur_ros_rtde_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ur_ros_rtde_uninstall-8d4a6bf6c6b1e0ae90e4.json",
+					"name" : "ur_ros_rtde_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/build/ur_ros_rtde",
+		"source" : "/home/alberto/Documents/kia_gd_ws/src/ur_ros_rtde/ur_ros_rtde"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}
